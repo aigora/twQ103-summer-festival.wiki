@@ -1,0 +1,5 @@
+Nuestro trabajo consiste en una web que permite comprar entradas para los conciertos y campings disponibles en Summer Festival.
+Primero te pide una serie de datos personales,si un menor de edad intenta comprar una entrada la página no se lo permitirá,a continuación con el uso de una biblioteca a la que hemos llamado "conciertos" salen 3 opciones para poder comprar la entrada del concierto al que quieres ir,una vez seleccionado uno te da la opción de poder comprar otra entrada,si desde el principio eliges la opción de coger los 3 conciertos juntos se le hará un 25% de descuento en el precio final.
+Después te pregunta si deseas ir a camping,las opciones son 3: no comprar camping,camping común o camping vip,con éste ultimo no saldrá la opción de comprar el servicio de autobús ya que está más cerca del festival,si se elige camping común se podrá optar a añadir el autobús del camping al recinto del festival por 20€.
+Finalmente aparece en pantalla el resumen de la compra y da la opción de aceptar el pago o no.
+
