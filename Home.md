@@ -8,6 +8,8 @@ Primero te pide una serie de datos personales,si un menor de edad intenta compra
 
 salen 3 opciones para poder comprar la entrada del concierto al que quieres ir,una vez seleccionado uno te da la opción de poder comprar otra entrada,si desde el principio eliges la opción de coger los 3 conciertos juntos se le hará un 25% de descuento en el precio final.
 
+![](https://user-images.githubusercontent.com/39329247/58131274-8a242b00-7c1e-11e9-99a4-fd5399624809.PNG)
+
 Después te pregunta si deseas ir a camping,las opciones son 3: no comprar camping,camping común o camping vip,con éste ultimo no saldrá la opción de comprar el servicio de autobús ya que está más cerca del festival,si se elige camping común se podrá optar a añadir el autobús del camping al recinto del festival por 20€.
 
 Finalmente aparece en pantalla el resumen de la compra y da la opción de aceptar el pago o no.
