@@ -2,7 +2,7 @@
 
 Nuestro trabajo consiste en una web que permite comprar entradas para los conciertos y campings disponibles en Summer Festival.
 
-Primero te pide una serie de datos personales,si un menor de edad intenta comprar una entrada la página no se lo permitirá,a continuación con el uso de una biblioteca a la que hemos llamado "conciertos"
+Primero te pide una serie de datos personales,si un menor de edad intenta comprar una entrada la página no se lo permitirá,a continuación con el uso de una biblioteca a la que hemos llamado "conciertos" https://github.com/aigora/twQ103-summer-festival/files/3204701/conciertos.txt
 
 ![](https://user-images.githubusercontent.com/39329247/58131074-ffdbc700-7c1d-11e9-8de7-7ea933d55bf4.PNG)
 
