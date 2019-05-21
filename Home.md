@@ -13,6 +13,7 @@ salen 3 opciones para poder comprar la entrada del concierto al que quieres ir,u
 Después te pregunta si deseas ir a camping,las opciones son 3: no comprar camping,camping común o camping vip,con éste ultimo no saldrá la opción de comprar el servicio de autobús ya que está más cerca del festival,si se elige camping común se podrá optar a añadir el autobús del camping al recinto del festival por 20€.
 
 Finalmente aparece en pantalla el resumen de la compra y da la opción de aceptar el pago o no.
-Este es el enlace del diagrama del trabajo:
-https://github.com/aigora/twQ103-summer-festival/files/3204469/ESQUEMA.pdf
+
+![](https://user-images.githubusercontent.com/39329247/58131412-ed15c200-7c1e-11e9-8eab-ff78f2e985cd.PNG)
+
 
