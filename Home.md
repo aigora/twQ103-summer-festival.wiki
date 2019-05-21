@@ -7,5 +7,6 @@ Primero te pide una serie de datos personales,si un menor de edad intenta compra
 Después te pregunta si deseas ir a camping,las opciones son 3: no comprar camping,camping común o camping vip,con éste ultimo no saldrá la opción de comprar el servicio de autobús ya que está más cerca del festival,si se elige camping común se podrá optar a añadir el autobús del camping al recinto del festival por 20€.
 
 Finalmente aparece en pantalla el resumen de la compra y da la opción de aceptar el pago o no.
+Este es el enlace del diagrama del trabajo:
 https://github.com/aigora/twQ103-summer-festival/files/3204469/ESQUEMA.pdf
 
