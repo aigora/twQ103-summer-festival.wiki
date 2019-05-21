@@ -15,5 +15,6 @@ Después te pregunta si deseas ir a camping,las opciones son 3: no comprar campi
 Finalmente aparece en pantalla el resumen de la compra y da la opción de aceptar el pago o no.
 
 ![](https://user-images.githubusercontent.com/39329247/58131412-ed15c200-7c1e-11e9-8eab-ff78f2e985cd.PNG)
+![](https://user-images.githubusercontent.com/39329247/58131438-fbfc7480-7c1e-11e9-9f0d-aca85f11a8a5.PNG)
 
 
